@@ -3,3 +3,8 @@ venv/
 __pycache__/
 .ipynb_checkpoints/
 chroma_db/
+lotus_chroma_db/
+HR_DATABASE/
+bank_database/
+shop_database/
+DATABASE/
